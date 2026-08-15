@@ -14,3 +14,21 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+# Haobing Zheng
+
+Graduate Student / Researcher
+
+## Research Interests
+
+- Atmospheric Remote Sensing
+- Cloud Remote Sensing
+- Satellite Meteorology
+- Nighttime Cloud Remote Sensing
+- Deep Learning for Remote Sensing
+- Satellite Data Fusion
+
+## Contact
+
+Email:
+- Academic: 24213020036@m.fudan.edu.cn
+- Personal: zhenghaobing2001@gmail.com
